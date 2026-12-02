@@ -1,0 +1,11 @@
+{
+ "lab": 6,
+ "title": "Networking for technicians: ports, protocols and the SOHO network",
+ "objectives": [
+  "Core 1 2.1 ports and protocols",
+  "Core 1 2.5 SOHO networks",
+  "Core 1 2.8 networking tools",
+  "Core 1 5.5 troubleshoot network issues"
+ ],
+ "network": true
+}

@@ -1,0 +1,269 @@
+{
+ "exam": "aplus-lab10",
+ "version": "2026-12",
+ "title": "A+ Mock exam 2 · Section A (covers Labs 6-9)",
+ "minutes": 45,
+ "marks_each": 1,
+ "questions": [
+  {
+   "n": 1,
+   "topic": "SOHO wireless",
+   "scenario": "A small shop in Osu wants Wi-Fi for its staff tills and free Wi-Fi for customers, and customers must not see the tills.",
+   "question": "What should the technician configure?",
+   "options": [
+    "MAC filtering only",
+    "One SSID with a strong password",
+    "Hide the SSID",
+    "A separate guest network (SSID) with client isolation from the staff network"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 2,
+   "topic": "Wireless security",
+   "scenario": "You are setting up a new router for a law office. All their devices are under three years old.",
+   "question": "Which wireless security should you choose?",
+   "options": [
+    "WPA3-Personal (or WPA2/WPA3 mixed mode if an old device needs it)",
+    "WEP",
+    "Open network with a captive portal",
+    "WPA with TKIP"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 3,
+   "topic": "Wireless channels",
+   "scenario": "Wi-Fi in a crowded apartment block in East Legon keeps dropping, and a scan shows dozens of 2.4 GHz networks.",
+   "question": "Which 2.4 GHz channels should you pick from to avoid overlap?",
+   "options": [
+    "2, 7 and 12",
+    "Any channel; they don't overlap",
+    "3, 8 and 13",
+    "1, 6 and 11"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 4,
+   "topic": "DHCP reservation",
+   "scenario": "The office printer gets a different IP address every few days, and staff keep losing their printer.",
+   "question": "What is the best fix on the SOHO router?",
+   "options": [
+    "Turn off DHCP for the whole office",
+    "Create a DHCP reservation for the printer's MAC address",
+    "Shorten the lease time",
+    "Move the printer to the guest network"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 5,
+   "topic": "Network tools",
+   "scenario": "In a new office, 24 wall ports are unlabelled and so is the patch panel.",
+   "question": "Which tool lets you trace which wall port goes to which patch-panel port?",
+   "options": [
+    "Tone generator and probe",
+    "Crimper",
+    "Loopback plug",
+    "Punchdown tool"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 6,
+   "topic": "Command line",
+   "scenario": "A Windows PC has a valid IP address, can ping its gateway and 8.8.8.8, but websites fail to load by name.",
+   "question": "Which command tests name resolution directly?",
+   "options": [
+    "pathping",
+    "tracert",
+    "netstat",
+    "nslookup"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 7,
+   "topic": "Command line",
+   "scenario": "After an unexpected shutdown, Windows shows errors about missing or corrupt system files.",
+   "question": "Which command checks and repairs protected system files?",
+   "options": [
+    "gpupdate /force",
+    "diskpart",
+    "sfc /scannow",
+    "chkdsk /f"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 8,
+   "topic": "Linux permissions",
+   "scenario": "A technician copies a backup script into Linux and runs ./backup.sh, but gets 'Permission denied'.",
+   "question": "Which command fixes this?",
+   "options": [
+    "chown root backup.sh",
+    "chmod +x backup.sh",
+    "mv backup.sh /tmp",
+    "sudo rm backup.sh"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 9,
+   "topic": "Linux disk space",
+   "scenario": "A Linux server reports 'No space left on device'.",
+   "question": "Which command shows how full each mounted file system is?",
+   "options": [
+    "ps aux",
+    "ls -l",
+    "df -h",
+    "top"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 10,
+   "topic": "Copying data",
+   "scenario": "200 GB of shared folders must be copied to a new NAS. The copy must be able to resume if it stops, and it must keep the folder permissions.",
+   "question": "Which Windows tool is best?",
+   "options": [
+    "robocopy",
+    "xcopy without switches",
+    "copy",
+    "Drag and drop in File Explorer"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 11,
+   "topic": "Malware removal",
+   "scenario": "A user's PC shows pop-ups and strange processes. You have checked and confirmed that the symptoms are malware.",
+   "question": "What is the NEXT step in the CompTIA malware removal procedure?",
+   "options": [
+    "Schedule scans",
+    "Quarantine the infected system (disconnect it from the network)",
+    "Enable System Restore",
+    "Educate the end user"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 12,
+   "topic": "Malware removal",
+   "scenario": "During malware removal on Windows, the procedure tells you to disable System Restore before remediating.",
+   "question": "Why?",
+   "options": [
+    "System Restore blocks the network",
+    "Malware can hide in restore points and come back if an old point is restored",
+    "It frees memory for the scanner",
+    "It speeds up the antivirus scan"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 13,
+   "topic": "Malware removal",
+   "scenario": "The malware has been removed, scans are scheduled and updates are installed.",
+   "question": "Which step comes just before educating the user?",
+   "options": [
+    "Investigate the symptoms",
+    "Disable System Restore",
+    "Quarantine the system",
+    "Enable System Restore and create a new restore point"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 14,
+   "topic": "Malware types",
+   "scenario": "Since installing a 'free video converter', a user's browser home page has changed, a new toolbar has appeared, and searches go to an unknown search site.",
+   "question": "What kind of malware is this most likely?",
+   "options": [
+    "Browser hijacker (adware or a potentially unwanted program)",
+    "Ransomware",
+    "Rootkit",
+    "Keylogger"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 15,
+   "topic": "Social engineering",
+   "scenario": "An accounts clerk gets a phone call from someone claiming to be from the bank's 'IT security desk', asking her to read out the code just sent to her phone 'to secure her account'.",
+   "question": "What is this attack called?",
+   "options": [
+    "Tailgating",
+    "Vishing (voice phishing)",
+    "Shoulder surfing",
+    "Phishing email"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 16,
+   "topic": "Backup types",
+   "scenario": "A firm takes a full backup on Sunday and a differential backup every weekday evening. The IT officer notices that Thursday's backup is much larger than Monday's.",
+   "question": "Why?",
+   "options": [
+    "The backup software is faulty",
+    "Thursday's backup includes the operating system",
+    "Each differential copies everything changed since the last FULL backup, so it grows during the week",
+    "Differentials compress less on Thursdays"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 17,
+   "topic": "Backup testing",
+   "scenario": "A clinic has backed up every night for two years, but has never restored anything.",
+   "question": "What is the most important improvement?",
+   "options": [
+    "Buy bigger backup drives",
+    "Back up twice a night",
+    "Do test restores regularly to prove the backups can be recovered",
+    "Turn off backups at weekends"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 18,
+   "topic": "Change management",
+   "scenario": "A technician wants to upgrade the office router's firmware at 11:00 on a Tuesday.",
+   "question": "What should happen first?",
+   "options": [
+    "Upgrade straight away; firmware updates are always safe",
+    "Email staff after the upgrade",
+    "Factory-reset the router first",
+    "Submit a change request with the purpose, risk, rollback plan and an agreed maintenance window"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 19,
+   "topic": "Incident response",
+   "scenario": "While fixing a staff laptop, a technician finds files that appear to be illegal content.",
+   "question": "What should the technician do?",
+   "options": [
+    "Stop, don't change anything, and report it to the proper authority under company policy, keeping the chain of custody",
+    "Ask the owner about the files",
+    "Copy the files to a USB stick as evidence",
+    "Delete the files and finish the repair"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 20,
+   "topic": "Power protection",
+   "scenario": "An office in Accra has frequent short power cuts (dumsor), and staff keep losing unsaved work when the PCs switch off.",
+   "question": "What is the best solution?",
+   "options": [
+    "A power strip with a switch",
+    "A bigger PSU",
+    "An uninterruptible power supply (UPS)",
+    "A surge protector"
+   ],
+   "fixed_order": false
+  }
+ ]
+}

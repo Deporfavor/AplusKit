@@ -1,0 +1,315 @@
+{
+ "lab": 5,
+ "title": "Mock exam 1 practical: three job cards",
+ "objectives": [
+  "Core 1 5.1, 5.2, 3.x"
+ ],
+ "bench": {
+  "pcs": {
+   "PC-1": {
+    "name": "PC-1",
+    "desc": "Admissions desktop (cleaned by an intern last week)",
+    "outlet": "live",
+    "power_cable": true,
+    "psu": {
+     "part": "PSU-450B",
+     "switch": "on",
+     "health": "good"
+    },
+    "case": {
+     "part": "CASE-MATX",
+     "dust": 0
+    },
+    "front_panel": false,
+    "board": {
+     "part": "MB-B760M-D4",
+     "atx24": true,
+     "eps8": true,
+     "cmos_v": 3.0
+    },
+    "cpu": {
+     "part": "CPU-I5-13400",
+     "seated": true
+    },
+    "cooler": {
+     "part": "COOL-STOCK-I",
+     "seated": true,
+     "fan": true,
+     "paste": "good"
+    },
+    "ram": {
+     "A2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     },
+     "B2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     }
+    },
+    "storage": {
+     "M2_1": {
+      "part": "SSD-NVME-500",
+      "health": "good",
+      "os": true,
+      "userdata": true,
+      "hours": 9100
+     }
+    },
+    "gpu": null,
+    "display": {
+     "cable": "board",
+     "monitor": "on"
+    },
+    "bios": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": true,
+     "virtualization": true,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    },
+    "bios_defaults": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    }
+   },
+   "PC-2": {
+    "name": "PC-2",
+    "desc": "Bursary desktop",
+    "outlet": "live",
+    "power_cable": true,
+    "psu": {
+     "part": "PSU-450B",
+     "switch": "on",
+     "health": "good"
+    },
+    "case": {
+     "part": "CASE-MATX",
+     "dust": 0
+    },
+    "front_panel": true,
+    "board": {
+     "part": "MB-B760M-D4",
+     "atx24": true,
+     "eps8": true,
+     "cmos_v": 3.0
+    },
+    "cpu": {
+     "part": "CPU-I5-13400",
+     "seated": true
+    },
+    "cooler": {
+     "part": "COOL-STOCK-I",
+     "seated": true,
+     "fan": true,
+     "paste": "good"
+    },
+    "ram": {
+     "A2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "dead"
+     },
+     "B2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     }
+    },
+    "storage": {
+     "M2_1": {
+      "part": "SSD-NVME-500",
+      "health": "good",
+      "os": true,
+      "userdata": true,
+      "hours": 9100
+     }
+    },
+    "gpu": null,
+    "display": {
+     "cable": "board",
+     "monitor": "on"
+    },
+    "bios": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": true,
+     "virtualization": true,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    },
+    "bios_defaults": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    }
+   },
+   "PC-3": {
+    "name": "PC-3",
+    "desc": "Media lab PC",
+    "outlet": "live",
+    "power_cable": true,
+    "psu": {
+     "part": "PSU-650G",
+     "switch": "on",
+     "health": "good"
+    },
+    "case": {
+     "part": "CASE-ATX-MID",
+     "dust": 2
+    },
+    "front_panel": true,
+    "board": {
+     "part": "MB-B760M-D4",
+     "atx24": true,
+     "eps8": true,
+     "cmos_v": 3.0
+    },
+    "cpu": {
+     "part": "CPU-I5-13400",
+     "seated": true
+    },
+    "cooler": {
+     "part": "COOL-STOCK-I",
+     "seated": true,
+     "fan": true,
+     "paste": "dry"
+    },
+    "ram": {
+     "A2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     },
+     "B2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     }
+    },
+    "storage": {
+     "M2_1": {
+      "part": "SSD-NVME-500",
+      "health": "good",
+      "os": true,
+      "userdata": true,
+      "hours": 9100
+     }
+    },
+    "gpu": {
+     "part": "GPU-RTX4060",
+     "seated": true,
+     "power": true
+    },
+    "display": {
+     "cable": "gpu",
+     "monitor": "on"
+    },
+    "bios": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": true,
+     "virtualization": true,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    },
+    "bios_defaults": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    }
+   }
+  },
+  "tickets": [
+   {
+    "id": "E1",
+    "pc": "PC-1",
+    "title": "Power button does nothing",
+    "from": "Admissions",
+    "symptom": "Since the intern cleaned it, pressing the power button does nothing at all.",
+    "faults": [
+     "front_panel"
+    ],
+    "needs_stress": false
+   },
+   {
+    "id": "E2",
+    "pc": "PC-2",
+    "title": "Continuous long beeps",
+    "from": "Bursary",
+    "symptom": "Long beeps over and over and nothing on the screen. Started on Monday.",
+    "faults": [
+     "ram_bad:A2"
+    ],
+    "needs_stress": false
+   },
+   {
+    "id": "E3",
+    "pc": "PC-3",
+    "title": "Shuts down when rendering video",
+    "from": "Media lab",
+    "symptom": "Fine for e-mail, but every time we render a video it switches off.",
+    "faults": [
+     "dust",
+     "paste_dry"
+    ],
+    "needs_stress": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "lab": 1,
+ "title": "The repair bench and the troubleshooting methodology",
+ "objectives": [
+  "Core 1 5.1 troubleshooting methodology",
+  "Core 1 3.x hardware components",
+  "Core 1 4.1 virtualization concepts (your codespace)"
+ ],
+ "bench": {
+  "pcs": {
+   "PC-1": {
+    "name": "PC-1",
+    "desc": "Registry office desktop (moved to a new office yesterday)",
+    "outlet": "live",
+    "power_cable": true,
+    "psu": {
+     "part": "PSU-450B",
+     "switch": "on",
+     "health": "good"
+    },
+    "case": {
+     "part": "CASE-MATX",
+     "dust": 0
+    },
+    "front_panel": true,
+    "board": {
+     "part": "MB-B760M-D4",
+     "atx24": true,
+     "eps8": true,
+     "cmos_v": 3.0
+    },
+    "cpu": {
+     "part": "CPU-I5-13400",
+     "seated": true
+    },
+    "cooler": {
+     "part": "COOL-STOCK-I",
+     "seated": true,
+     "fan": true,
+     "paste": "good"
+    },
+    "ram": {
+     "A2": {
+      "part": "RAM-D4-8-3200",
+      "seated": true,
+      "health": "good"
+     },
+     "B2": {
+      "part": "RAM-D4-8-3200",
+      "seated": false,
+      "health": "good"
+     }
+    },
+    "storage": {
+     "M2_1": {
+      "part": "SSD-NVME-500",
+      "health": "good",
+      "os": true,
+      "userdata": true,
+      "hours": 9100
+     }
+    },
+    "gpu": null,
+    "display": {
+     "cable": "board",
+     "monitor": "on"
+    },
+    "bios": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": true,
+     "virtualization": true,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    },
+    "bios_defaults": {
+     "boot_mode": "uefi",
+     "secure_boot": true,
+     "tpm": true,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "USB",
+      "PXE"
+     ]
+    }
+   }
+  },
+  "tickets": [
+   {
+    "id": "T1",
+    "pc": "PC-1",
+    "title": "PC won't start after the office move",
+    "from": "Mrs Asante, Registry",
+    "symptom": "Since the movers brought it to the new office it beeps for a long time\nand the screen stays black. It worked perfectly last week.",
+    "faults": [
+     "ram_unseated:B2"
+    ],
+    "needs_stress": false
+   }
+  ]
+ }
+}

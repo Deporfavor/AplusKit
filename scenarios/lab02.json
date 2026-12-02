@@ -1,0 +1,91 @@
+{
+ "lab": 2,
+ "title": "Build a PC: compatibility, power and firmware",
+ "objectives": [
+  "Core 1 3.2 RAM",
+  "Core 1 3.4 storage",
+  "Core 1 3.5 motherboards, CPUs, BIOS/UEFI settings",
+  "Core 1 3.6 power supplies",
+  "Core 2 1.x Windows 11 requirements"
+ ],
+ "bench": {
+  "budget": 20000,
+  "pcs": {
+   "BUILD-1": {
+    "name": "BUILD-1",
+    "desc": "Empty bench: build the Media Unit's editing workstation",
+    "outlet": "live",
+    "power_cable": true,
+    "front_panel": false,
+    "psu": null,
+    "case": null,
+    "board": null,
+    "cpu": null,
+    "cooler": null,
+    "ram": {},
+    "storage": {},
+    "gpu": null,
+    "display": {
+     "cable": null,
+     "monitor": "on"
+    },
+    "bios": {
+     "boot_mode": "uefi",
+     "secure_boot": false,
+     "tpm": false,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "USB",
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "SATA3",
+      "SATA4",
+      "PXE"
+     ]
+    },
+    "bios_defaults": {
+     "boot_mode": "uefi",
+     "secure_boot": false,
+     "tpm": false,
+     "xmp": false,
+     "virtualization": false,
+     "boot_order": [
+      "USB",
+      "M2_1",
+      "M2_2",
+      "SATA1",
+      "SATA2",
+      "SATA3",
+      "SATA4",
+      "PXE"
+     ]
+    }
+   }
+  },
+  "tickets": [
+   {
+    "id": "B1",
+    "pc": "BUILD-1",
+    "title": "New video editing workstation for the Media Unit",
+    "from": "Head of Media Unit",
+    "symptom": "We edit 4K video and keep years of footage. Please build us a reliable workstation.",
+    "faults": [
+     "build"
+    ],
+    "needs_stress": true,
+    "requirements": [
+     "Windows 11 (needs UEFI boot, Secure Boot and TPM 2.0)",
+     "CPU with at least 8 cores, kept cool under full load",
+     "At least 32 GB RAM in dual-channel, running at its rated speed",
+     "Windows on an NVMe SSD of at least 1 TB, plus a 2 TB+ hard drive for archives",
+     "A dedicated graphics card, with the monitor plugged into it",
+     "PSU no more than 80% loaded at full power; must pass a stress test",
+     "Total parts budget: GHS 20,000"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "lab": 9,
+ "title": "Backups, recovery and operational procedures",
+ "objectives": [
+  "Core 2 4.3 backup and recovery",
+  "Core 2 4.1 documentation and ticketing",
+  "Core 2 4.2 change management",
+  "Core 2 4.4-4.5 safety and environment"
+ ],
+ "backup": "full"
+}

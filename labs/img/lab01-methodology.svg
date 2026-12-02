@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="ac53030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker></defs>
+<rect width="900" height="440" fill="#ffffff"/>
+<rect x="30.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e8f0fc" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="175.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e8f0fc" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="320.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e8f0fc" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="465.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e8f0fc" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="610.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e8f0fc" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="755.0" y="110.0" width="128.0" height="120.0" rx="10" fill="#e6f4ea" stroke="#9db7e0" stroke-width="1.2"/>
+<rect x="30.0" y="340.0" width="840.0" height="80.0" rx="8" fill="#fff8db" stroke="#c9b458" stroke-width="1"/>
+<line x1="160.0" y1="170.0" x2="173.0" y2="170.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="305.0" y1="170.0" x2="318.0" y2="170.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="450.0" y1="170.0" x2="463.0" y2="170.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="595.0" y1="170.0" x2="608.0" y2="170.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="740.0" y1="170.0" x2="753.0" y2="170.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<path d="M 352,232 C 352,300 205,300 205,234" stroke="#c53030" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#ac53030)"/>
+<text x="24.0" y="34.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">The CompTIA troubleshooting methodology</text>
+<text x="24.0" y="56.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">Six steps, in order. Always consider corporate policies and back up data before you change anything.</text>
+<rect x="62.0" y="122.0" width="64.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="94.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 1</text>
+<text x="94.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Identify the</text>
+<text x="94.0" y="175.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">problem</text>
+<text x="94.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">ask the user, what</text>
+<text x="94.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">changed? back up data</text>
+<rect x="207.0" y="122.0" width="64.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="239.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 2</text>
+<text x="239.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Establish a</text>
+<text x="239.0" y="175.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">theory</text>
+<text x="239.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">question the obvious;</text>
+<text x="239.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">simplest cause first</text>
+<rect x="352.0" y="122.0" width="64.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="384.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 3</text>
+<text x="384.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Test the</text>
+<text x="384.0" y="175.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">theory</text>
+<text x="384.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">confirm the cause</text>
+<text x="384.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">before changing</text>
+<rect x="497.0" y="122.0" width="64.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="529.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 4</text>
+<text x="529.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Plan and</text>
+<text x="529.0" y="175.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">implement</text>
+<text x="529.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">the fix; escalate</text>
+<text x="529.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">if you can't</text>
+<rect x="642.0" y="122.0" width="64.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="674.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 5</text>
+<text x="674.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Verify full</text>
+<text x="674.0" y="175.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">functionality</text>
+<text x="674.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">does it all work?</text>
+<text x="674.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">prevent a repeat</text>
+<rect x="787.0" y="122.0" width="64.0" height="20" rx="10" fill="#2f855a"/>
+<text x="819.0" y="136.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">Step 6</text>
+<text x="819.0" y="160.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Document</text>
+<text x="819.0" y="198.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">findings, actions,</text>
+<text x="819.0" y="211.1" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">outcome</text>
+<text x="280.0" y="312.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#c53030" xml:space="preserve">theory not confirmed? new theory (or escalate)</text>
+<text x="42.0" y="360.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Analogy: a doctor, not a mechanic who swaps parts until it works</text>
+<text x="42.0" y="380.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">Listen to the symptoms (1), suspect a cause (2), run a test (3), treat (4), check the patient recovered (5), write the notes (6).</text>
+<text x="42.0" y="395.6" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">Swapping good parts costs money and hides the real cause.</text>
+</svg>

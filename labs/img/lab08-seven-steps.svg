@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370">
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker></defs>
+<rect width="900" height="370" fill="#ffffff"/>
+<rect x="20.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#1d5fbf" stroke-width="2"/>
+<rect x="145.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#c53030" stroke-width="2"/>
+<rect x="270.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#c05621" stroke-width="2"/>
+<rect x="395.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#7b3fbf" stroke-width="2"/>
+<rect x="520.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#2f855a" stroke-width="2"/>
+<rect x="645.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#c05621" stroke-width="2"/>
+<rect x="770.0" y="100.0" width="112.0" height="130.0" rx="10" fill="#f1f3f5" stroke="#1d5fbf" stroke-width="2"/>
+<rect x="20.0" y="285.0" width="860.0" height="70.0" rx="8" fill="#fff8db" stroke="#c9b458" stroke-width="1"/>
+<line x1="133.0" y1="165.0" x2="143.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="258.0" y1="165.0" x2="268.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="383.0" y1="165.0" x2="393.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="508.0" y1="165.0" x2="518.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="633.0" y1="165.0" x2="643.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<line x1="758.0" y1="165.0" x2="768.0" y2="165.0" stroke="#1f2933" stroke-width="2" stroke-linecap="round" marker-end="url(#a1f2933)"/>
+<text x="24.0" y="34.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">CompTIA's malware removal procedure: seven steps, in this order</text>
+<text x="24.0" y="56.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">The order matters: each step protects the next one.</text>
+<rect x="61.0" y="110.0" width="30.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="76.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">1</text>
+<text x="76.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Investigate</text>
+<text x="76.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">and verify</text>
+<text x="76.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">symptoms</text>
+<rect x="186.0" y="110.0" width="30.0" height="20" rx="10" fill="#c53030"/>
+<text x="201.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">2</text>
+<text x="201.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Quarantine:</text>
+<text x="201.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">isolate</text>
+<text x="201.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">the PC</text>
+<rect x="311.0" y="110.0" width="30.0" height="20" rx="10" fill="#c05621"/>
+<text x="326.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">3</text>
+<text x="326.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Disable</text>
+<text x="326.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">System</text>
+<text x="326.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Restore</text>
+<rect x="436.0" y="110.0" width="30.0" height="20" rx="10" fill="#7b3fbf"/>
+<text x="451.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">4</text>
+<text x="451.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Remediate:</text>
+<text x="451.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">update, scan,</text>
+<text x="451.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">remove</text>
+<rect x="561.0" y="110.0" width="30.0" height="20" rx="10" fill="#2f855a"/>
+<text x="576.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">5</text>
+<text x="576.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Schedule</text>
+<text x="576.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">scans, run</text>
+<text x="576.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">updates</text>
+<rect x="686.0" y="110.0" width="30.0" height="20" rx="10" fill="#c05621"/>
+<text x="701.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">6</text>
+<text x="701.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Enable</text>
+<text x="701.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Restore, make</text>
+<text x="701.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">restore point</text>
+<rect x="811.0" y="110.0" width="30.0" height="20" rx="10" fill="#1d5fbf"/>
+<text x="826.0" y="124.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">7</text>
+<text x="826.0" y="155.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">Educate</text>
+<text x="826.0" y="168.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">the end</text>
+<text x="826.0" y="182.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">user</text>
+<text x="201.0" y="250.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#c53030" xml:space="preserve">stop the spread</text>
+<text x="326.0" y="250.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#c05621" xml:space="preserve">old points may</text>
+<text x="326.0" y="263.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#c05621" xml:space="preserve">be infected</text>
+<text x="701.0" y="250.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#c05621" xml:space="preserve">a clean point</text>
+<text x="701.0" y="263.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#c05621" xml:space="preserve">to go back to</text>
+<text x="32.0" y="305.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Analogy: treating an infection in a ward</text>
+<text x="32.0" y="325.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">Confirm it (1), isolate the patient (2), bin contaminated supplies (3), treat (4),</text>
+<text x="32.0" y="340.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">book check-ups (5), restock clean supplies (6), teach hygiene (7).</text>
+</svg>

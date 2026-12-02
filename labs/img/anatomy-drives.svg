@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 660" width="1220" height="660">
+
+<rect width="1220" height="660" fill="#ffffff"/>
+<rect x="40.0" y="580.0" width="1140.0" height="66.0" rx="8" fill="#fff8db" stroke="#c9b458" stroke-width="1"/>
+<line x1="250.0" y1="392.2" x2="250.0" y2="255.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="340.1" y1="444.2" x2="340.1" y2="307.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="137.4" y1="457.2" x2="137.4" y2="320.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="227.5" y1="509.2" x2="227.5" y2="372.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="250.0" y1="247.2" x2="250.0" y2="110.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="340.1" y1="299.2" x2="340.1" y2="162.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="137.4" y1="312.2" x2="137.4" y2="175.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="227.5" y1="364.2" x2="227.5" y2="227.0" stroke="#a0aec0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="800.0" y1="80.0" x2="800.0" y2="560.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="137.4,465.0 227.5,517.0 227.5,504.0 137.4,452.0" fill="#7c8795" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="340.1,452.0 227.5,517.0 227.5,504.0 340.1,439.0" fill="#636b77" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="250.0,387.0 340.1,439.0 227.5,504.0 137.4,452.0" fill="#a0aec0" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="178.3" y1="455.1" x2="167.5" y2="461.3" stroke="#2f855a" stroke-width="2" stroke-opacity="0.75"/>
+<line x1="192.4" y1="463.2" x2="181.5" y2="469.4" stroke="#2f855a" stroke-width="2" stroke-opacity="0.75"/>
+<line x1="206.4" y1="471.3" x2="195.6" y2="477.5" stroke="#2f855a" stroke-width="2" stroke-opacity="0.75"/>
+<polygon points="137.4,320.0 227.5,372.0 227.5,371.4 137.4,319.4" fill="#b8bcc0" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round" fill-opacity="0.5"/>
+<polygon points="340.1,307.0 227.5,372.0 227.5,371.4 340.1,306.4" fill="#929699" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round" fill-opacity="0.5"/>
+<polygon points="250.0,254.3 340.1,306.4 227.5,371.4 137.4,319.4" fill="#edf2f7" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round" fill-opacity="0.5"/>
+<ellipse cx="246.6" cy="305.1" rx="55.5" ry="31.8" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.4"/>
+<ellipse cx="246.6" cy="298.6" rx="55.5" ry="31.8" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.4"/>
+<ellipse cx="246.6" cy="298.6" rx="9" ry="5" fill="#4a5568"/>
+<polygon points="137.4,175.0 227.5,227.0 227.5,223.1 137.4,171.1" fill="#586375" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="340.1,162.0 227.5,227.0 227.5,223.1 340.1,158.1" fill="#464f5d" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="250.0,106.1 340.1,158.1 227.5,223.1 137.4,171.1" fill="#718096" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="863.8,320.9 1044.8,425.4 1044.8,422.5 863.8,318.0" fill="#246746" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="1081.0,404.5 1044.8,425.4 1044.8,422.5 1081.0,401.6" fill="#1d5237" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="900.0,297.1 1081.0,401.6 1044.8,422.5 863.8,318.0" fill="#2f855a" stroke="#1f2933" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="917.3,313.8 950.2,332.8 925.5,347.0 892.6,328.0" fill="#2d3748" stroke="#e2e8f0" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="963.3,340.4 996.3,359.4 971.6,373.6 938.7,354.6" fill="#2d3748" stroke="#e2e8f0" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="1009.4,367.0 1042.3,386.0 1017.6,400.2 984.7,381.2" fill="#2d3748" stroke="#e2e8f0" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="1048.9,389.8 1068.7,401.2 1044.0,415.4 1024.2,404.0" fill="#718096" stroke="#e2e8f0" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="897.5" y1="301.4" x2="871.2" y2="316.6" stroke="#f6e05e" stroke-width="1.4"/>
+<line x1="900.2" y1="302.9" x2="873.8" y2="318.1" stroke="#f6e05e" stroke-width="1.4"/>
+<line x1="902.8" y1="304.5" x2="876.5" y2="319.7" stroke="#f6e05e" stroke-width="1.4"/>
+<line x1="905.4" y1="306.0" x2="879.1" y2="321.2" stroke="#f6e05e" stroke-width="1.4"/>
+<line x1="908.1" y1="307.5" x2="881.7" y2="322.7" stroke="#f6e05e" stroke-width="1.4"/>
+<line x1="910.7" y1="309.0" x2="884.4" y2="324.2" stroke="#f6e05e" stroke-width="1.4"/>
+<text x="24.0" y="34.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Anatomy of storage: inside an HDD and an NVMe SSD</text>
+<text x="24.0" y="56.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">Why hard drives click and die from knocks, and why SSDs are fast and silent but wear out.</text>
+<line x1="227.5" y1="342.1" x2="268.0" y2="290.1" stroke="#2d3748" stroke-width="6" stroke-linecap="round"/>
+<circle cx="227.5" cy="342.1" r="7" fill="#2d3748"/>
+<circle cx="268.0" cy="290.1" r="4" fill="#e53e3e"/>
+<line x1="295.0" y1="184.1" x2="470.0" y2="120.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="295.0" cy="184.1" r="3.2" fill="#1f2933"/>
+<circle cx="484.0" cy="120.0" r="11" fill="#805ad5"/>
+<text x="484.0" y="124.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">1</text>
+<text x="502.0" y="119.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Sealed cover</text>
+<text x="502.0" y="135.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">never open: one speck of dust ruins it</text>
+<line x1="286.0" y1="275.8" x2="470.0" y2="205.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="286.0" cy="275.8" r="3.2" fill="#1f2933"/>
+<circle cx="484.0" cy="205.0" r="11" fill="#805ad5"/>
+<text x="484.0" y="209.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">2</text>
+<text x="502.0" y="204.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Platters (magnetic disks)</text>
+<text x="502.0" y="220.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">spin at 5,400-7,200 rpm</text>
+<line x1="268.0" y1="290.1" x2="470.0" y2="285.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="268.0" cy="290.1" r="3.2" fill="#1f2933"/>
+<circle cx="484.0" cy="285.0" r="11" fill="#805ad5"/>
+<text x="484.0" y="289.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">3</text>
+<text x="502.0" y="284.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Read/write head on the actuator arm</text>
+<text x="502.0" y="300.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">floats nanometres above the platter</text>
+<line x1="272.5" y1="483.2" x2="470.0" y2="420.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="272.5" cy="483.2" r="3.2" fill="#1f2933"/>
+<circle cx="484.0" cy="420.0" r="11" fill="#805ad5"/>
+<text x="484.0" y="424.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">4</text>
+<text x="502.0" y="419.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Base + logic board</text>
+<text x="502.0" y="435.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">SATA data + SATA power connectors</text>
+<text x="250.0" y="545.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#9c4221" xml:space="preserve">Clicking = the head failing to find its track.</text>
+<text x="250.0" y="565.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#1f2933" xml:space="preserve">A knock while spinning = head crash. Back up first!</text>
+<text x="1000.0" y="110.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2933" xml:space="preserve">NVMe SSD (M.2 2280)</text>
+<line x1="967.5" y1="357.0" x2="880.0" y2="170.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="967.5" cy="357.0" r="3.2" fill="#1f2933"/>
+<circle cx="894.0" cy="170.0" r="11" fill="#2f855a"/>
+<text x="894.0" y="174.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">1</text>
+<text x="912.0" y="169.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">NAND flash chips</text>
+<text x="912.0" y="185.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">hold the data; wear out</text>
+<line x1="1046.4" y1="402.6" x2="990.0" y2="470.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="1046.4" cy="402.6" r="3.2" fill="#1f2933"/>
+<circle cx="1004.0" cy="470.0" r="11" fill="#2f855a"/>
+<text x="1004.0" y="474.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">2</text>
+<text x="1022.0" y="469.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Controller</text>
+<text x="1022.0" y="485.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">+ DRAM cache</text>
+<line x1="886.8" y1="310.4" x2="830.0" y2="520.0" stroke="#5b6773" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="886.8" cy="310.4" r="3.2" fill="#1f2933"/>
+<circle cx="844.0" cy="520.0" r="11" fill="#2f855a"/>
+<text x="844.0" y="524.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff" xml:space="preserve">3</text>
+<text x="862.0" y="519.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Edge connector (M key)</text>
+<text x="862.0" y="535.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#5b6773" xml:space="preserve">PCIe lanes: 3,500-7,000 MB/s</text>
+<text x="52.0" y="600.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2933" xml:space="preserve">Compare</text>
+<text x="52.0" y="620.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">HDD: cheapest per TB, moving parts, ~150 MB/s.   SATA SSD: ~550 MB/s.   NVMe SSD: no moving parts, 5-12x faster than SATA, shock-proof;</text>
+<text x="52.0" y="634.8" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" text-anchor="start" font-weight="normal" fill="#1f2933" xml:space="preserve">watch its wear level (TBW) in SMART. Recovering data from a dead SSD is much harder, so back up!</text>
+</svg>

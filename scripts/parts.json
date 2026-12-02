@@ -1,0 +1,49 @@
+{
+  "_note": "Prices are fictional teaching prices in Ghana cedis (GHS). Watts = typical full-load draw.",
+  "MB-B760M-D4": {"cat": "motherboard", "name": "B760M micro-ATX board, LGA1700, DDR4", "price": 1900, "socket": "LGA1700", "form": "mATX", "ram": "DDR4", "slots": ["A1", "A2", "B1", "B2"], "m2": ["M2_1", "M2_2"], "sata": ["SATA1", "SATA2", "SATA3", "SATA4"], "video_out": true},
+  "MB-Z790-D5": {"cat": "motherboard", "name": "Z790 ATX board, LGA1700, DDR5", "price": 3600, "socket": "LGA1700", "form": "ATX", "ram": "DDR5", "slots": ["A1", "A2", "B1", "B2"], "m2": ["M2_1", "M2_2", "M2_3"], "sata": ["SATA1", "SATA2", "SATA3", "SATA4"], "video_out": true},
+  "MB-B650-D5": {"cat": "motherboard", "name": "B650 ATX board, AM5, DDR5", "price": 2700, "socket": "AM5", "form": "ATX", "ram": "DDR5", "slots": ["A1", "A2", "B1", "B2"], "m2": ["M2_1", "M2_2"], "sata": ["SATA1", "SATA2", "SATA3", "SATA4"], "video_out": true},
+  "MB-A520M-D4": {"cat": "motherboard", "name": "A520M micro-ATX board, AM4, DDR4", "price": 1100, "socket": "AM4", "form": "mATX", "ram": "DDR4", "slots": ["A2", "B2"], "m2": ["M2_1"], "sata": ["SATA1", "SATA2", "SATA3", "SATA4"], "video_out": true},
+  "MB-H610I-D4": {"cat": "motherboard", "name": "H610 mini-ITX board, LGA1700, DDR4", "price": 1500, "socket": "LGA1700", "form": "ITX", "ram": "DDR4", "slots": ["A1", "B1"], "m2": ["M2_1"], "sata": ["SATA1", "SATA2"], "video_out": true},
+  "MB-NAS-6S": {"cat": "motherboard", "name": "NAS board, LGA1700, DDR4, 6 SATA + hardware RAID", "price": 2400, "socket": "LGA1700", "form": "mATX", "ram": "DDR4", "slots": ["A2", "B2"], "m2": ["M2_1"], "sata": ["SATA1", "SATA2", "SATA3", "SATA4", "SATA5", "SATA6"], "video_out": true, "raid": true},
+
+  "CPU-I3-13100": {"cat": "cpu", "name": "Intel Core i3-13100 (4 cores)", "price": 1700, "socket": "LGA1700", "cores": 4, "watts": 70, "igpu": true},
+  "CPU-I5-13400": {"cat": "cpu", "name": "Intel Core i5-13400 (10 cores)", "price": 2900, "socket": "LGA1700", "cores": 10, "watts": 85, "igpu": true},
+  "CPU-I7-14700K": {"cat": "cpu", "name": "Intel Core i7-14700K (20 cores)", "price": 5800, "socket": "LGA1700", "cores": 20, "watts": 190, "igpu": true},
+  "CPU-R5-7600": {"cat": "cpu", "name": "AMD Ryzen 5 7600 (6 cores)", "price": 2800, "socket": "AM5", "cores": 6, "watts": 85, "igpu": true},
+  "CPU-R7-7700X": {"cat": "cpu", "name": "AMD Ryzen 7 7700X (8 cores)", "price": 4200, "socket": "AM5", "cores": 8, "watts": 140, "igpu": true},
+  "CPU-R5-5600": {"cat": "cpu", "name": "AMD Ryzen 5 5600 (6 cores, no integrated graphics)", "price": 1500, "socket": "AM4", "cores": 6, "watts": 85, "igpu": false},
+
+  "COOL-STOCK-I": {"cat": "cooler", "name": "Intel stock cooler (LGA1700)", "price": 150, "sockets": ["LGA1700"], "capacity": 110},
+  "COOL-STOCK-A": {"cat": "cooler", "name": "AMD stock cooler (AM4/AM5)", "price": 150, "sockets": ["AM4", "AM5"], "capacity": 110},
+  "COOL-TOWER": {"cat": "cooler", "name": "Tower air cooler, 120 mm fan", "price": 550, "sockets": ["LGA1700", "AM4", "AM5"], "capacity": 240},
+  "COOL-AIO240": {"cat": "cooler", "name": "240 mm AIO liquid cooler", "price": 1300, "sockets": ["LGA1700", "AM4", "AM5"], "capacity": 300},
+
+  "RAM-D4-8-3200": {"cat": "ram", "name": "8 GB DDR4-3200 DIMM", "price": 350, "type": "DDR4", "gb": 8, "speed": 3200, "base": 2133},
+  "RAM-D4-16-3200": {"cat": "ram", "name": "16 GB DDR4-3200 DIMM", "price": 600, "type": "DDR4", "gb": 16, "speed": 3200, "base": 2133},
+  "RAM-D5-16-5600": {"cat": "ram", "name": "16 GB DDR5-5600 DIMM", "price": 750, "type": "DDR5", "gb": 16, "speed": 5600, "base": 4800},
+  "RAM-D5-32-6000": {"cat": "ram", "name": "32 GB DDR5-6000 DIMM", "price": 1400, "type": "DDR5", "gb": 32, "speed": 6000, "base": 4800},
+
+  "SSD-NVME-500": {"cat": "storage", "name": "500 GB NVMe SSD (M.2 2280)", "price": 500, "bus": "NVMe", "form": "M.2", "kind": "SSD", "gb": 500},
+  "SSD-NVME-1TB": {"cat": "storage", "name": "1 TB NVMe SSD (M.2 2280)", "price": 900, "bus": "NVMe", "form": "M.2", "kind": "SSD", "gb": 1000},
+  "SSD-NVME-2TB": {"cat": "storage", "name": "2 TB NVMe SSD (M.2 2280)", "price": 1700, "bus": "NVMe", "form": "M.2", "kind": "SSD", "gb": 2000},
+  "SSD-SATA-1TB": {"cat": "storage", "name": "1 TB SATA SSD (2.5-inch)", "price": 800, "bus": "SATA", "form": "2.5", "kind": "SSD", "gb": 1000},
+  "HDD-SATA-2TB": {"cat": "storage", "name": "2 TB SATA hard drive (3.5-inch, 7200 rpm)", "price": 900, "bus": "SATA", "form": "3.5", "kind": "HDD", "gb": 2000},
+  "HDD-SATA-4TB": {"cat": "storage", "name": "4 TB SATA hard drive (3.5-inch, 7200 rpm, NAS grade)", "price": 1400, "bus": "SATA", "form": "3.5", "kind": "HDD", "gb": 4000},
+
+  "PSU-450B": {"cat": "psu", "name": "450 W 80 PLUS Bronze PSU (1x PCIe 8-pin)", "price": 600, "watts": 450, "pcie8": 1},
+  "PSU-650G": {"cat": "psu", "name": "650 W 80 PLUS Gold PSU (2x PCIe 8-pin)", "price": 1100, "watts": 650, "pcie8": 2},
+  "PSU-850G": {"cat": "psu", "name": "850 W 80 PLUS Gold PSU (3x PCIe 8-pin)", "price": 1500, "watts": 850, "pcie8": 3},
+
+  "GPU-GTX1650": {"cat": "gpu", "name": "GeForce GTX 1650, 4 GB (75 W, slot powered)", "price": 2200, "watts": 75, "pcie8": 0},
+  "GPU-RTX4060": {"cat": "gpu", "name": "GeForce RTX 4060, 8 GB (115 W, 1x 8-pin)", "price": 4300, "watts": 115, "pcie8": 1},
+  "GPU-RTX4070": {"cat": "gpu", "name": "GeForce RTX 4070, 12 GB (200 W, 1x 8-pin)", "price": 7900, "watts": 200, "pcie8": 1},
+  "GPU-RTX4080": {"cat": "gpu", "name": "GeForce RTX 4080, 16 GB (320 W, 3x 8-pin)", "price": 14000, "watts": 320, "pcie8": 3},
+
+  "CASE-ATX-MID": {"cat": "case", "name": "Mid-tower case (fits ATX, mATX, ITX)", "price": 700, "fits": ["ATX", "mATX", "ITX"]},
+  "CASE-MATX": {"cat": "case", "name": "Micro-ATX case (fits mATX, ITX)", "price": 500, "fits": ["mATX", "ITX"]},
+  "CASE-ITX": {"cat": "case", "name": "Mini-ITX case (fits ITX only)", "price": 650, "fits": ["ITX"]},
+
+  "CMOS-CR2032": {"cat": "misc", "name": "CR2032 3 V coin cell (CMOS battery)", "price": 30},
+  "PASTE": {"cat": "misc", "name": "Thermal paste, 4 g tube", "price": 40}
+}

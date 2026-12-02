@@ -1,0 +1,11 @@
+{
+ "lab": 10,
+ "title": "Mock exam 2 practical: the Friday-afternoon office",
+ "objectives": [
+  "Core 1 2.x, 5.5; Core 2 1.x, 2.x, 4.3"
+ ],
+ "network": true,
+ "malware": "exam",
+ "backup": "exam",
+ "perm_fault": true
+}

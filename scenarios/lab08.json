@@ -1,0 +1,10 @@
+{
+ "lab": 8,
+ "title": "Security: removing malware the CompTIA way",
+ "objectives": [
+  "Core 2 2.x malware types and removal procedure",
+  "Core 2 2.x least privilege and permissions",
+  "Core 2 3.x troubleshoot security issues"
+ ],
+ "malware": "full"
+}

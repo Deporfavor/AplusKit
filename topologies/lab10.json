@@ -1,0 +1,55 @@
+{
+  "lab": 10,
+  "title": "Mock exam 2 practical network",
+  "nodes": {
+    "SW1": {
+      "type": "switch",
+      "config": [
+        "configure terminal",
+        "hostname SW1",
+        "end"
+      ]
+    },
+    "R1": {
+      "type": "router",
+      "config": "hostname HOME-ROUTER\n!\nip route 0.0.0.0/0 198.51.100.1\n!\ninterface e0\n description LAN\n ip address 192.168.1.1/24\n!\ninterface e1\n description WAN-TO-ISP\n ip address 198.51.100.2/30\n!\n",
+      "run": [
+        "iptables -t nat -A POSTROUTING -o e1 -j MASQUERADE",
+        "now=$(date +%s); printf '%s 02:aa:bb:cc:dd:01 192.168.1.100 tablet-reception *\\n%s 02:aa:bb:cc:dd:02 192.168.1.101 phone-guest *\\n' $((now+86400)) $((now+86400)) > /run/netlab/R1.leases; exec dnsmasq --conf-file=$CCNA_HOME/my-work/lab10/dnsmasq.conf --pid-file=/run/netlab/dnsmasq-R1.pid --dhcp-leasefile=/run/netlab/R1.leases --log-facility=/run/netlab/dnsmasq-R1.log --user=root --group=root"
+      ]
+    },
+    "ISP": {
+      "type": "router",
+      "config": "hostname ISP\n!\ninterface e0\n ip address 198.51.100.1/30\n!\ninterface e1\n ip address 203.0.113.1/24\n!\n"
+    },
+    "SRV": {
+      "type": "host",
+      "ip": "203.0.113.10/24",
+      "gw": "203.0.113.1",
+      "www": "<h1>srv.isp.example</h1><p>You reached the Internet. Name resolution, gateway and NAT all work.</p>"
+    },
+    "PC1": {
+      "type": "host"
+    }
+  },
+  "links": [
+    [
+      "PC1:e0",
+      "SW1:e1"
+    ],
+    [
+      "SW1:e8",
+      "R1:e0"
+    ],
+    [
+      "R1:e1",
+      "ISP:e0"
+    ],
+    [
+      "ISP:e1",
+      "SRV:e0"
+    ]
+  ],
+  "ascii": "  +-----+ e1   +-----+ e8   e0 +-------------+ e1   e0 +-----+ e1  e0 +-----+\n  | PC1 |------| SW1 |---------| HOME-ROUTER |----------| ISP |-------| SRV |\n  +-----+      +-----+      .1 +-------------+ .2    .1 +-----+ .1    +-----+\n   DHCP client               DHCP + DNS + NAT                      srv.isp.example",
+  "image": "labs/img/lab10-topology.svg"
+}

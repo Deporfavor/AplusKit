@@ -1,0 +1,269 @@
+{
+ "exam": "aplus-lab05",
+ "version": "2026-12",
+ "title": "A+ Mock exam 1 · Section A (covers Labs 1-4)",
+ "minutes": 45,
+ "marks_each": 1,
+ "questions": [
+  {
+   "n": 1,
+   "topic": "Troubleshooting methodology",
+   "scenario": "A desktop freezes at random. You suspect a faulty RAM stick, swap it with a known-good one, and the freezing stops in testing.",
+   "question": "According to the CompTIA methodology, what is the NEXT step?",
+   "options": [
+    "Document findings, actions and outcomes",
+    "Establish a plan of action to resolve the problem and implement the solution",
+    "Establish a new theory",
+    "Identify the problem"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 2,
+   "topic": "Troubleshooting methodology",
+   "scenario": "Before touching a manager's laptop, the technician asks what changed recently, checks the logs, and makes sure the manager's files are backed up.",
+   "question": "Which step of the methodology is this?",
+   "options": [
+    "Establish a theory of probable cause",
+    "Verify full system functionality",
+    "Identify the problem",
+    "Document findings"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 3,
+   "topic": "Troubleshooting methodology",
+   "scenario": "Your theory was a loose SATA cable. You reseat it and the drive is still not detected.",
+   "question": "What should you do now?",
+   "options": [
+    "Replace the motherboard",
+    "Document the solution",
+    "Close the job card as 'unable to fix'",
+    "Establish a new theory or escalate"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 4,
+   "topic": "POST",
+   "scenario": "A brand-new build powers on and the fans spin, but there is no picture. The board beeps a repeating pattern that the motherboard manual lists as a memory error.",
+   "question": "What should you try FIRST?",
+   "options": [
+    "Reinstall the operating system",
+    "Reseat the RAM, in the slots the manual recommends",
+    "Replace the CPU",
+    "Flash the BIOS"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 5,
+   "topic": "Power",
+   "scenario": "After a power cut, a PC is completely dead: no fans, no lights, nothing happens at the power button.",
+   "question": "What should you check FIRST?",
+   "options": [
+    "The wall socket and power strip (test with a known-good device), the cable and the PSU switch",
+    "Reseat the CPU",
+    "Replace the motherboard",
+    "Clear the CMOS"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 6,
+   "topic": "Cooling",
+   "scenario": "A technician replaced a CPU cooler yesterday. Today the PC switches itself off after about 10 minutes of work, and the BIOS reports 98 °C. The fan is spinning.",
+   "question": "What is the most likely cause?",
+   "options": [
+    "A dead CMOS battery",
+    "Faulty RAM",
+    "The new cooler is not making proper contact (protective film left on, or not seated or clamped evenly)",
+    "A virus"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 7,
+   "topic": "Power supply load",
+   "scenario": "A customer upgraded to a powerful graphics card. The PC is fine at the desktop but restarts by itself a few minutes into a game.",
+   "question": "What is the most likely cause?",
+   "options": [
+    "A failing CMOS battery",
+    "The power supply can't deliver enough wattage under full load",
+    "The monitor cable",
+    "The keyboard driver"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 8,
+   "topic": "Motherboard faults",
+   "scenario": "During a repair you see swollen tops and brown residue on several capacitors near the CPU socket.",
+   "question": "What should you do?",
+   "options": [
+    "Update the BIOS",
+    "Clean the residue and return the PC",
+    "Add a second fan",
+    "Recommend replacing the motherboard, because the capacitors have failed"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 9,
+   "topic": "Drive failure",
+   "scenario": "A laptop's hard drive makes clicking noises, files take ages to open, and the BIOS shows a SMART warning.",
+   "question": "What should you do FIRST?",
+   "options": [
+    "Reinstall Windows on the same drive",
+    "Back up the user's data straight away, then replace the drive",
+    "Defragment the drive",
+    "Run a long format to fix the bad sectors"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 10,
+   "topic": "Memory speeds",
+   "scenario": "A PC has one DDR4-3200 module and you add one DDR4-2666 module.",
+   "question": "How will the memory run?",
+   "options": [
+    "Each module at its own speed",
+    "The PC refuses to boot",
+    "Both modules at the slower speed (2666) or lower",
+    "Both at 3200"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 11,
+   "topic": "UEFI settings",
+   "scenario": "Installing Windows 11 on a new desktop stops with 'This PC can't run Windows 11'. The CPU and RAM meet the requirements.",
+   "question": "Which UEFI settings should you check?",
+   "options": [
+    "Boot logo and NumLock",
+    "TPM 2.0 (fTPM/PTT) and Secure Boot",
+    "Fan curve and XMP",
+    "Virtualization and USB legacy support"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 12,
+   "topic": "Boot mode",
+   "scenario": "A system disk cloned from an old PC (MBR, legacy boot) is put into a new PC whose firmware is set to UEFI only. The disk shows up in the firmware, but the PC says 'No bootable device'.",
+   "question": "What is the cause?",
+   "options": [
+    "The CMOS battery is flat",
+    "The SATA cable is faulty",
+    "The disk is too small",
+    "Boot mode mismatch: an MBR/legacy disk can't boot in UEFI-only mode (turn on CSM/legacy or convert the disk to GPT)"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 13,
+   "topic": "M.2 compatibility",
+   "scenario": "A technician puts an M.2 SATA SSD into a laptop's M.2 slot. The firmware does not detect it. The manual says the slot is 'M.2 PCIe NVMe only'.",
+   "question": "Why is the drive not detected?",
+   "options": [
+    "The slot only supports NVMe; it can't talk to an M.2 SATA drive even though the drive fits",
+    "The drive must be formatted first",
+    "M.2 drives need a SATA power cable",
+    "M.2 only works in desktops"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 14,
+   "topic": "RAID capacity",
+   "scenario": "A small server has four 2 TB drives in RAID 5.",
+   "question": "How much usable space does the array give?",
+   "options": [
+    "8 TB",
+    "6 TB",
+    "4 TB",
+    "2 TB"
+   ],
+   "fixed_order": true
+  },
+  {
+   "n": 15,
+   "topic": "RAID 10",
+   "scenario": "A file server uses four 1 TB drives in RAID 10 (two mirrored pairs, striped).",
+   "question": "Which statement is TRUE?",
+   "options": [
+    "It gives 1 TB and survives three failures",
+    "It gives 4 TB and survives any two failures",
+    "It gives 2 TB and survives one failed drive in each mirrored pair",
+    "It gives 3 TB and survives one failure"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 16,
+   "topic": "RAID vs backup",
+   "scenario": "An office keeps its files on a RAID 1 NAS. Ransomware encrypts the shared folder.",
+   "question": "Why didn't RAID 1 protect the files?",
+   "options": [
+    "RAID 1 only mirrors the operating system",
+    "RAID 1 only works with SSDs",
+    "The NAS should have used RAID 0",
+    "RAID 1 copies every change to both disks immediately, including the encryption; it protects against a disk failing, not against data being destroyed"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 17,
+   "topic": "File systems",
+   "scenario": "Copying a 6 GB video onto a USB stick fails with 'file is too large'. The stick must work on both Windows and macOS.",
+   "question": "What should you format it as?",
+   "options": [
+    "ext4",
+    "FAT32",
+    "exFAT",
+    "NTFS with compression"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 18,
+   "topic": "Partition style",
+   "scenario": "A new 3 TB data drive set up as MBR shows only about 2 TB available in Disk Management.",
+   "question": "How do you use the whole drive?",
+   "options": [
+    "Enable compression",
+    "Format it FAT32",
+    "Create a RAID 0",
+    "Convert (initialise) it as GPT"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 19,
+   "topic": "Laptop display",
+   "scenario": "A laptop screen is very dark. If you shine a torch on it, you can just make out the desktop.",
+   "question": "Which part has most likely failed?",
+   "options": [
+    "The backlight (or its power circuit)",
+    "The GPU",
+    "The Wi-Fi antenna in the lid",
+    "The RAM"
+   ],
+   "fixed_order": false
+  },
+  {
+   "n": 20,
+   "topic": "Battery safety",
+   "scenario": "A customer's laptop touchpad is bulging upwards and the case no longer closes flat.",
+   "question": "What should the technician do?",
+   "options": [
+    "Stop using and charging it, remove the swollen battery carefully, and dispose of it by local regulations",
+    "Press the case closed and return the laptop",
+    "Update the BIOS to recalibrate the battery",
+    "Puncture the battery to release the gas"
+   ],
+   "fixed_order": false
+  }
+ ]
+}

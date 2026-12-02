@@ -1,0 +1,11 @@
+{
+ "lab": 7,
+ "title": "Operating systems and the command line",
+ "objectives": [
+  "Core 2 1.x Linux features and tools",
+  "Core 2 1.x file systems and permissions",
+  "Core 2 4.8 scripting basics",
+  "Core 2 1.x Windows command-line tools (mapping)"
+ ],
+ "os_lab": true
+}
